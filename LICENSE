@@ -1,0 +1,61 @@
+SUSTech Campus Studio
+Copyright © 2026 SUSTech Campus Studio contributors
+
+This repository contains separately licensed works. The license for each
+component is listed below. The SPDX header on a source file identifies
+the license for that file.
+
+1. Standalone software — Apache-2.0
+
+The build driver (build.py), JavaScript tools (tools/*.js), tests, CI
+workflow and these standalone Python tools are licensed under the Apache
+License, Version 2.0.
+
+    tools/check_plaza_lawn.py
+    tools/export_boundary.py
+    tools/export_views.py
+    tools/walk_web28.py
+
+The full license is in LICENSES/Apache-2.0.txt.
+
+2. Blender scripts and modules — GPL-3.0-or-later
+
+All other Python files in tools/ are Blender scripts or support modules
+that work with Blender objects, materials and meshes. This includes
+tools/envelope.py and tools/site_alignment.py. These files are free
+software. You may redistribute them and/or modify them under the terms
+of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any
+later version.
+
+These programs are distributed in the hope that they will be useful,
+but WITHOUT ANY WARRANTY, without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General
+Public License in LICENSES/GPL-3.0-or-later.txt for details.
+
+3. Original creative works — CC-BY-NC-4.0
+
+The original creative parts of the companion Blender model, textures,
+screenshots, project artwork, camera and route data, and documentation
+(including the export guide) are licensed under Creative Commons
+Attribution-NonCommercial 4.0 International. You may share and adapt
+them for noncommercial purposes with attribution, a link to the
+license and an indication of any changes.
+
+Suggested credit
+SUSTech Campus Studio contributors
+https://github.com/sustech-campus/sustech-campus-studio
+https://creativecommons.org/licenses/by-nc/4.0/
+
+The full license is in LICENSES/CC-BY-NC-4.0.txt. Its noncommercial
+condition applies only to the creative works covered by this section.
+
+4. Third-party material
+
+Third-party software, map data and other third-party content retain
+their own terms. See THIRD_PARTY_NOTICES.md for sources, attribution
+and separate licenses. This project grants no permission to use
+university marks as branding or to imply endorsement.
+
+This is an unofficial reconstruction for visualization. Its estimated
+dimensions are unsuitable for navigation, surveying or flight planning.

@@ -1,0 +1,786 @@
+{
+  "width": 1088,
+  "height": 680,
+  "checks": [
+    {
+      "id": "mid",
+      "position": [
+        -405,
+        -600,
+        136
+      ],
+      "yaw": 66.371,
+      "pitch": -77,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "north",
+      "position": [
+        -382,
+        -540,
+        112
+      ],
+      "yaw": -18.435,
+      "pitch": -73,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "southeast",
+      "position": [
+        -385,
+        -632,
+        119
+      ],
+      "yaw": 34.509,
+      "pitch": -69,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "slope",
+      "position": [
+        -414,
+        -689,
+        97
+      ],
+      "yaw": 21.038,
+      "pitch": -76,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "low",
+      "position": [
+        -398,
+        -634,
+        33
+      ],
+      "yaw": 32.574,
+      "pitch": -18,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "cross",
+      "position": [
+        -380,
+        -596,
+        31.5
+      ],
+      "yaw": 37.875,
+      "pitch": -18,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "fork",
+      "position": [
+        -354,
+        -554,
+        32
+      ],
+      "yaw": -144.211,
+      "pitch": -18,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "garden",
+      "position": [
+        -381,
+        -587,
+        33
+      ],
+      "yaw": -110.772,
+      "pitch": -18,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "turn",
+      "position": [
+        -359,
+        -540,
+        31.8
+      ],
+      "yaw": -167.905,
+      "pitch": -18,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "wall",
+      "position": [
+        -373,
+        -560,
+        31.3
+      ],
+      "yaw": -125.362,
+      "pitch": -18,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "northwest",
+      "position": [
+        -399,
+        -503,
+        31
+      ],
+      "yaw": -90.0,
+      "pitch": -18,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "fulladm",
+      "position": [
+        -442,
+        -644,
+        135
+      ],
+      "yaw": 16.39,
+      "pitch": -78,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "west",
+      "position": [
+        -466,
+        -571,
+        136
+      ],
+      "yaw": -6.71,
+      "pitch": -78,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "alleast",
+      "position": [
+        -297,
+        -665,
+        204
+      ],
+      "yaw": -13.496,
+      "pitch": -72,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "allwest",
+      "position": [
+        -389,
+        -686,
+        199
+      ],
+      "yaw": 29.745,
+      "pitch": -79,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "between",
+      "position": [
+        -353,
+        -544,
+        92
+      ],
+      "yaw": -164.476,
+      "pitch": -60,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "boulevard",
+      "position": [
+        -386,
+        -658,
+        32
+      ],
+      "yaw": 34.695,
+      "pitch": -18,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "southlink",
+      "position": [
+        -425,
+        -679,
+        31
+      ],
+      "yaw": -37.875,
+      "pitch": -18,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "ramp",
+      "position": [
+        -330.8,
+        -540,
+        32.7
+      ],
+      "yaw": -140.4,
+      "pitch": -21,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "down",
+      "position": [
+        -364,
+        -584,
+        31.5
+      ],
+      "yaw": 29.899,
+      "pitch": -11,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "high",
+      "position": [
+        -355,
+        -597,
+        80
+      ],
+      "yaw": 17.65,
+      "pitch": -50,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "eye",
+      "position": [
+        -369,
+        -584,
+        48
+      ],
+      "yaw": 21.801,
+      "pitch": -29,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "eastpath",
+      "position": [
+        -368,
+        -544,
+        31
+      ],
+      "yaw": 79.695,
+      "pitch": -13,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "guard",
+      "position": [
+        -323,
+        -551,
+        30.8
+      ],
+      "yaw": -87.709,
+      "pitch": -13,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "facing",
+      "position": [
+        -334.5,
+        -540,
+        31.1
+      ],
+      "yaw": -144.162,
+      "pitch": -14,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "entry",
+      "position": [
+        -365,
+        -551,
+        30.75
+      ],
+      "yaw": -69.444,
+      "pitch": -10,
+      "fov": 78,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-sw",
+      "position": [
+        -442,
+        -726,
+        30.76
+      ],
+      "yaw": 128.234,
+      "pitch": -12,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-swroad",
+      "position": [
+        -431,
+        -744.7,
+        32
+      ],
+      "yaw": 17.186,
+      "pitch": -19,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-swback",
+      "position": [
+        -404,
+        -754,
+        31.23
+      ],
+      "yaw": -47.726,
+      "pitch": -16,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-swair",
+      "position": [
+        -443,
+        -765,
+        75
+      ],
+      "yaw": 36.158,
+      "pitch": -68,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-swcorner",
+      "position": [
+        -416,
+        -745,
+        31
+      ],
+      "yaw": 132.709,
+      "pitch": -14,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-arc",
+      "position": [
+        -263.8,
+        -601.8,
+        31.24
+      ],
+      "yaw": -132.166,
+      "pitch": -12,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-arcside",
+      "position": [
+        -277.6,
+        -623.3,
+        31.3
+      ],
+      "yaw": 38.889,
+      "pitch": -14,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-arcair",
+      "position": [
+        -277,
+        -596,
+        44
+      ],
+      "yaw": 169.992,
+      "pitch": -33,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-west",
+      "position": [
+        -397,
+        -661,
+        31.24
+      ],
+      "yaw": 115.56,
+      "pitch": -12,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-westview",
+      "position": [
+        -404,
+        -668,
+        50
+      ],
+      "yaw": 69.444,
+      "pitch": -34,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-gates",
+      "position": [
+        -327,
+        -554,
+        31.3
+      ],
+      "yaw": 151.189,
+      "pitch": -12,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-east",
+      "position": [
+        -299,
+        -724,
+        30.6
+      ],
+      "yaw": 38.558,
+      "pitch": -15,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-eastair",
+      "position": [
+        -248,
+        -723,
+        80
+      ],
+      "yaw": -28.61,
+      "pitch": -48,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "sci-fore",
+      "position": [
+        -373,
+        -764.8,
+        30.6
+      ],
+      "yaw": 71.996,
+      "pitch": -18,
+      "fov": 73,
+      "time": "afternoon"
+    },
+    {
+      "id": "admBridge",
+      "position": [
+        -482.6,
+        -593,
+        30.48
+      ],
+      "yaw": 97.66,
+      "pitch": -10,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admBridgeE",
+      "position": [
+        -404,
+        -603.7,
+        30.3
+      ],
+      "yaw": -81.43,
+      "pitch": -11,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admWest",
+      "position": [
+        -482,
+        -584,
+        30.4
+      ],
+      "yaw": -169.56,
+      "pitch": -15,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admWestArcade",
+      "position": [
+        -493,
+        -631,
+        30.6
+      ],
+      "yaw": 20.77,
+      "pitch": -13,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admWhole",
+      "position": [
+        -448,
+        -689,
+        122
+      ],
+      "yaw": 1.74,
+      "pitch": -63,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admEast",
+      "position": [
+        -399,
+        -642,
+        31.2
+      ],
+      "yaw": -130.86,
+      "pitch": -12,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admEastTop",
+      "position": [
+        -390,
+        -664,
+        71
+      ],
+      "yaw": -68.96,
+      "pitch": -59,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admSouth",
+      "position": [
+        -497,
+        -638,
+        30.42
+      ],
+      "yaw": 125.68,
+      "pitch": -12,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admSouthTop",
+      "position": [
+        -476,
+        -682,
+        74
+      ],
+      "yaw": 30.14,
+      "pitch": -58,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admCourt",
+      "position": [
+        -447,
+        -643,
+        30.53
+      ],
+      "yaw": 53.13,
+      "pitch": -17,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admUpper",
+      "position": [
+        -434.53,
+        -590,
+        35.47
+      ],
+      "yaw": -173.36,
+      "pitch": -13,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "admSouthDoor",
+      "position": [
+        -423.4,
+        -663.8,
+        30.5
+      ],
+      "yaw": -41.06,
+      "pitch": -15,
+      "fov": 77,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynWest",
+      "position": [
+        -465,
+        -537,
+        102
+      ],
+      "yaw": 0,
+      "pitch": -85,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynNorth",
+      "position": [
+        -416,
+        -496,
+        101
+      ],
+      "yaw": 0,
+      "pitch": -84,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynPond",
+      "position": [
+        -420,
+        -489,
+        31.4
+      ],
+      "yaw": -164,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynPalm",
+      "position": [
+        -429,
+        -483,
+        31.3
+      ],
+      "yaw": 152,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynGarden",
+      "position": [
+        -453,
+        -513,
+        31.1
+      ],
+      "yaw": 24,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynWalk",
+      "position": [
+        -459,
+        -523,
+        30.9
+      ],
+      "yaw": -136,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynCorner",
+      "position": [
+        -467,
+        -536,
+        30.9
+      ],
+      "yaw": -157,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynBridge",
+      "position": [
+        -474,
+        -544,
+        31
+      ],
+      "yaw": 76,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynUp",
+      "position": [
+        -478,
+        -562,
+        31.2
+      ],
+      "yaw": 12,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynBike",
+      "position": [
+        -478,
+        -553,
+        31
+      ],
+      "yaw": 174,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynCross",
+      "position": [
+        -378,
+        -500,
+        31.6
+      ],
+      "yaw": -122,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynLink",
+      "position": [
+        -487,
+        -474,
+        31.5
+      ],
+      "yaw": 138,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    },
+    {
+      "id": "lynPier",
+      "position": [
+        -488,
+        -529,
+        31.6
+      ],
+      "yaw": 45,
+      "pitch": -17,
+      "fov": 85,
+      "time": "afternoon"
+    }
+  ]
+}

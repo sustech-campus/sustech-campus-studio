@@ -1,0 +1,22 @@
+# Local workspaces and model payloads
+/public/
+/build/
+/dist/
+*.blend
+*.blend[0-9]*
+*.glb
+*.geo
+*.zip
+*.bin
+/model/*
+!/model/SHA256SUMS
+
+# Generated files and local configurations
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env*
+*.tmp
+*.log
+.DS_Store

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SUSTech Model Export"
+  short_description: "Stage and check SUSTech Campus Walk assets"
+  default_prompt: "Use $sustech-model-export to check the campus assets, compare matching views and report any issues with the export."
