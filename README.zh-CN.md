@@ -87,6 +87,12 @@ npm test
 
 测试覆盖脚本语法、路线与机位数据、输出目录保护和 Three.js 打包结果，无需 Blender 或网页工程。
 
+## 参与项目
+
+[纠正校园模型](https://github.com/sustech-campus/sustech-campus-studio/issues/new?template=campus.yml) · [反馈工具问题](https://github.com/sustech-campus/sustech-campus-studio/issues/new?template=tools.yml) · [贡献指南](https://github.com/sustech-campus/.github/blob/main/CONTRIBUTING.zh-CN.md)
+
+如果模型与实景有出入，写下地点和你观察到的差异即可。可以用地标描述位置，也可以直接附上漫游分享链接。
+
 ## 许可
 
 | 内容 | 许可 |

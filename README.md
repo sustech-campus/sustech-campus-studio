@@ -87,6 +87,12 @@ npm test
 
 The tests check script syntax, route and camera data, output directory safeguards and the generated Three.js bundle. They run without Blender or the viewer checkout.
 
+## Contribute
+
+[Suggest a campus correction](https://github.com/sustech-campus/sustech-campus-studio/issues/new?template=campus.yml) · [Report a Studio bug](https://github.com/sustech-campus/sustech-campus-studio/issues/new?template=tools.yml) · [Contribution guide](https://github.com/sustech-campus/.github/blob/main/CONTRIBUTING.md)
+
+To report a difference between the scene and the campus, tell us where to look and what you observed. A landmark or a shared view is enough to get started.
+
 ## License
 
 | Component | License |

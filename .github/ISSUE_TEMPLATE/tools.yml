@@ -1,0 +1,40 @@
+name: Studio Bug · 工具问题
+description: Report scene download, Blender, export or validation failures. 反馈母版下载、打开、导出或检查失败。
+title: "[Studio] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports are public. Remove tokens, cookies, personal paths and private URLs. Keep the full scene out of attachments.
+        反馈内容公开可见。请删去令牌、Cookie、个人路径和私有链接，不要附上完整母版。
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · 操作步骤
+      description: What were you trying to do? Include the command if relevant. 请写下目标和操作步骤，使用命令行时可附命令。
+      placeholder: |
+        In Studio, run python3 build.py --check-only with Walk in the same parent folder.
+        将两个仓库放在同一父目录下，在 Studio 中运行 python3 build.py --check-only。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened? · 实际结果
+      description: Where did it fail, and what did you expect? 在哪一步出错？预期结果是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: System and versions · 系统与版本
+      description: |
+        Include relevant versions of your OS, Studio, Blender, Python or Node.js. For scene issues, add the ModelScope revision or SHA-256 if available.
+        可填写操作系统、Studio、Blender、Python 或 Node.js 的相关版本。涉及母版时，可补充魔搭版本或 SHA-256。
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error excerpt · 报错片段
+      description: Paste only the relevant lines after removing sensitive details. 仅粘贴与问题相关且已脱敏的几行日志。
+      render: text

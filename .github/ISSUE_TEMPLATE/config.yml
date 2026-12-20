@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Viewer Bug · 网页问题
+    url: https://github.com/sustech-campus/sustech-campus-walk/issues/new?template=viewer.yml
+    about: Tell Walk about controls, performance or graphics. 向 Walk 反馈操控、性能或画面问题。

@@ -1,0 +1,39 @@
+name: Campus Correction · 校园纠错
+description: Help check buildings, paths, bridges and greenery against the real campus. 核对建筑、道路、桥梁和绿化。
+title: "[Campus] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A location and one observation are enough. Photos and Blender experience are optional.
+        写下地点和一处观察即可。无需提供照片，也不用会 Blender。
+  - type: textarea
+    id: location
+    attributes:
+      label: Location or shared view · 位置或机位链接
+      description: Name a landmark and direction, or paste a link from Share. 写下地标和观察方向，或粘贴漫游分享链接。
+      placeholder: |
+        Facing Lynn Library from the banyan tree, left side of the bridge entrance.
+        从大榕树面向琳恩图书馆，入口桥头的左侧。
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: What should we check? · 需要核对什么？
+      description: Compare the model with what you saw. Mark any uncertainty. 请描述模型和现场的差异，不确定之处也可注明。
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Observation date · 观察时间
+      description: An approximate month or year helps us account for renovations. 大致年月即可，方便区分不同时期的改建。
+  - type: textarea
+    id: references
+    attributes:
+      label: Photos or references · 照片或参考资料
+      description: |
+        A photo from a similar angle, a source link or a video timestamp can help.
+        Only upload material you can share publicly. Blur faces and licence plates.
+        可附同角度照片、公开来源链接或视频时间点。只上传有权公开的材料，请遮挡人脸和车牌。
